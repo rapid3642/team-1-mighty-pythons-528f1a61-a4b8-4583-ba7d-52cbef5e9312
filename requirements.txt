@@ -1,6 +1,6 @@
 attrs==22.1.0; python_version >= "3.7"
 colorama==0.4.6; python_version >= "3.7" and python_full_version < "3.0.0" and sys_platform == "win32" or sys_platform == "win32" and python_version >= "3.7" and python_full_version >= "3.7.0"
-coverage==6.5.0; python_version >= "3.7"
+coverage==7.16.2; python_version >= "3.7"
 docutils==0.18.1; (python_version >= "2.7" and python_full_version < "3.0.0") or (python_full_version >= "3.5.0")
 exceptiongroup==1.0.4; python_version < "3.11" and python_version >= "3.7"
 flake8==4.0.1; python_version >= "3.6"
